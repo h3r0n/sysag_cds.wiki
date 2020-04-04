@@ -8,19 +8,19 @@ Rappresentano persone fisiche che contribuiscono all'esito della simulazione. Ne
 * Attivisti/Politici: ?  
 ### Fattori:
 I diversi fattori della simulazione influenzano il suo andamento e possono variare in seguito ad eventi programmati o casuali. Distinguiamo i seguenti fattori:
-* Contagiosità: 
-* Diffusione informazioni:
+* Contagiosità: dipende dagli altri fattori che possono ostacolare la diffusione del virus.
+* Diffusione informazioni: dipende dalla disponibilità e l'utilizzo di strumenti di informazione come televisione, smartphone, computer. 
 * Morale: ?
-* Igiene: ?
+* Igiene: dipende dall'impiego di dispositivi di protezione individuale (DPI) come mascherine,guanti,tute,norme igieniche.
 ### Eventi: 
-
-* Decreti:
-* Notizie Speciali:
+L'andamento del sistema è intervallato da eventi programmati e casuali che alterano le caratteristiche della simulazione. 
+* Decreti: stabiliscono norme di comportamento che influenzano fattori ed agenti.
+* Notizie Speciali: stabiliscono rependine variazioni di fattori o influenze su tipologie di agenti.
 ### Strutture:
-
-* Parchi:
-* Ospedali:
-* Supermercati:
-* Ristoranti:
-* Cinema:
-* Bar:
+La mappa è composta da strutture aventi un numero massimo di agenti da ospitare, orari di apertura e chiusura, e una distanza media tra le persone ospitate.
+* Parchi: ospitano un massimo di ? agenti.
+* Ospedali: ospitano un massimo di ? agenti.
+* Supermercati: ospitano un massimo di ? agenti.
+* Ristoranti: ospitano un massimo di ? agenti.
+* Cinema: ospitano un massimo di ? agenti.
+* Bar: ospitano un massimo di ? agenti.
