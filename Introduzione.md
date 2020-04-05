@@ -1,5 +1,5 @@
 Lo scopo del progetto è di effettuare una simulazione della trasmissione del virus che causa la patologia COVID19 in un ambiente virtuale composto da agenti.
-La simulazione è basata principalmente su due componenti:
+La simulazione è basata principalmente su quattro componenti:
 ### Agenti:
 Rappresentano persone fisiche che contribuiscono all'esito della simulazione. Ne distingueremo diverse tipologie, ciascuno avente una propria conoscenza e uno spettro di azioni, entrambi dinamicamente variabili:
 * Cittadini: agenti caratterizzati da un'occupazione, necessità personali e svaghi, ciascuno rappresentabile da un luogo nella mappa virtuale.
