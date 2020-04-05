@@ -15,12 +15,12 @@ I diversi fattori della simulazione influenzano il suo andamento e possono varia
 ### Eventi: 
 L'andamento del sistema è intervallato da eventi programmati e casuali che alterano le caratteristiche della simulazione. 
 * Decreti: stabiliscono norme di comportamento che influenzano fattori ed agenti.
-* Notizie Speciali: stabiliscono rependine variazioni di fattori o influenze su tipologie di agenti.
+* Notizie Speciali: stabiliscono repentine variazioni di fattori o influenze su tipologie di agenti.
 ### Strutture:
 La mappa è composta da strutture aventi un numero massimo di agenti da ospitare, orari di apertura e chiusura, e una distanza media tra le persone ospitate.
-* Parchi: ospitano un massimo di ? agenti.
-* Ospedali: ospitano un massimo di ? agenti.
-* Supermercati: ospitano un massimo di ? agenti.
-* Ristoranti: ospitano un massimo di ? agenti.
-* Cinema: ospitano un massimo di ? agenti.
-* Bar: ospitano un massimo di ? agenti.
+* Parchi: ospitano un massimo di ? agenti che si trovano ad una distanza ? tra loro.
+* Ospedali: ospitano un massimo di ? agenti che si trovano ad una distanza ? tra loro.
+* Supermercati: ospitano un massimo di ? agenti che si trovano ad una distanza ? tra loro.
+* Ristoranti: ospitano un massimo di ? agenti che si trovano ad una distanza ? tra loro.
+* Cinema: ospitano un massimo di ? agenti che si trovano ad una distanza ? tra loro.
+* Bar: ospitano un massimo di ? agenti che si trovano ad una distanza ? tra loro.
