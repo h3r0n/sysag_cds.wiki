@@ -9,3 +9,8 @@ Gli Agenti sono i primi fautori delle sorti della simulazione. Di seguito ne ana
 * Le contravvenzioni da loro effettuate e la loro presenza scoraggia le azioni di svago dei **cittadini**.
 ### Operatori Sanitari
 * Ogni operatore ha una probabilità associata al rischio di contagiarsi, di contagiare e di guarire i malati di COVID19.
+* Ogni operatore risiede in un ospedale e ad esso è associata una percentuale di guariti rispetto al tempo ed una capienza massima.
+### Caratteristiche Comuni
+* Gli agenti non possono essere generati dopo l'avvio della simulazione.
+* Gli agenti possono morire in seguito alla malattia COVID19.
+
