@@ -9,7 +9,8 @@ Tale agente elabora innanzitutto gli argomenti passati da linea di comando volti
 7. Probabilità di creare LAVORATORI (tra 0 e 1)
 8. Numero di BUILDING per lato, considerando che la mappa è un quadrato. Deve essere >= 2
 9. Numero di BUSINESS\
-\Successivamente,viene istanziata la classe **Statistics** che ha il compito di compilare le statistiche del sistema durante la sua esecuzione,mediante messaggi inviati da ciascun agente PERSON, quali:
+\
+Successivamente,viene istanziata la classe **Statistics** che ha il compito di compilare le statistiche del sistema durante la sua esecuzione,mediante messaggi inviati da ciascun agente PERSON, quali:
 * Numero di agenti PERSON correntemente infetti
 * Numero totale di agenti PERSON infettati
 * Numero di agenti PERSON guariti
