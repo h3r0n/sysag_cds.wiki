@@ -1,4 +1,4 @@
-Gli agenti **Person** sono caratterizzati da:
+Gli agenti **Person**,che divengono **Worker** se lavorano presso un _Business_ , sono caratterizzati da:
 * Una propria abitazione
 * Stato delle scorte alimentari
 * Stato della malattia COVID-19
@@ -16,6 +16,10 @@ Il contagio è stato modellato secondo il modello SEIR che ammette per ogni indi
 * _SUSCEPTIBLE_ indica un individuo che non ha ancora contratto il virus
 * _EXPOSED_ indica un individuo che si trova in una condizione tale da poter contrarre il virus
 * _INFECTIOUS_ indica un individuo che ha contratto il virus e che è contagioso
-* _RECOVERED_ indica un individuo che è guarito dall' infezione e non può essere nuovamente contagiato\
+* _RECOVERED_ indica un individuo che è guarito dall' infezione e non può essere nuovamente contagiato
+***
+### Contagio
 Il contagio può avvenire quando due o più individui,di cui almeno uno contagioso,si trovano nello stesso istante sulla stessa **Road**,**Building** o **Business** e avviene calcolando due eventi conseguenti, quali la probabilità che l'individuo sano e il contagiato si incontrino e la probabilità che l'infezione avvenga.\
 La probabilità associata al verificarsi di questi eventi è dipendente da parametri quali il distanziamento sociale associato alla Location in questione e dal valore dei DPI, Dispositivi di Protezione Individuale, indossati dagli individui.
+***
+
